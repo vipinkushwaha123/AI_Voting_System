@@ -1,0 +1,2 @@
+face_landmark.tflite comes from the MediaPipe 0.10.21 package by Google (Apache License 2.0):
+https://www.apache.org/licenses/LICENSE-2.0
